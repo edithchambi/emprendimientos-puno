@@ -1,0 +1,11 @@
+title: Impulsa Puno - Emprendimientos Locales
+email: contacto@impulsapuno.pe
+description: >-
+  Directorio digital para apoyar y difundir los emprendimientos 
+  de estudiantes y negocios locales en Puno.
+baseurl: "/emprendimientos-puno"
+url: ""
+
+theme: minima
+plugins:
+  - jekyll-feed
