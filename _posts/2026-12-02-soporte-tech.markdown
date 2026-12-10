@@ -19,3 +19,7 @@ Diagnóstico gratuito para estudiantes presentando carné universitario.
 <a href="https://wa.me" target="_blank" style="display: inline-block; background-color: #25D366; color: white; padding: 10px 18px; border-radius: 8px; text-decoration: none; font-weight: bold; margin-top: 10px;">
   💬 Consultar por WhatsApp
 </a>
+
+![Servicios de Soporte Tech]({{ '/assets/img/soporte-tech.jpg' | relative_url }})
+
+sss
