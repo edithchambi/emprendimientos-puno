@@ -19,3 +19,6 @@ Entregas gratuitas en la puerta principal de la universidad y delivery en el cen
 <a href="https://wa.me" target="_blank" style="display: inline-block; background-color: #25D366; color: white; padding: 10px 18px; border-radius: 8px; text-decoration: none; font-weight: bold; margin-top: 10px;">
   💬 Pedir por WhatsApp
 </a>
+
+![Productos de Dulce Altiplano]({{ '/assets/img/dulce-altiplano.jpg' | relative_url }})
+
