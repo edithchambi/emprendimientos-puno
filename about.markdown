@@ -14,3 +14,5 @@ Somos una plataforma web estática desarrollada por estudiantes para dar visibil
 
 ### ¿Quieres aparecer en el directorio?
 Envíanos el nombre de tu negocio, una breve descripción, tus precios y tu número de contacto a través de nuestro correo o formulario estudiantil.
+---
+*Mantenimiento y control de versiones gestionado con GitHub Pages y Jekyll (Diciembre 2026).*
