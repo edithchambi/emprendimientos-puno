@@ -1,0 +1,179 @@
+---
+---
+
+@import "minima";
+
+/* Paleta cálida del Altiplano (Terracota, Dorado, Crema) */
+body {
+  background-color: #fdf8f2;
+  color: #3d2c2e;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+/* Encabezado cálido degradado */
+.site-header {
+  background: linear-gradient(135deg, #9a3412 0%, #c2410c 50%, #d97706 100%);
+  border-top: none;
+  border-bottom: 4px solid #f59e0b;
+  box-shadow: 0 4px 15px rgba(154, 52, 18, 0.25);
+  padding: 14px 0;
+}
+
+.site-title, .site-title:visited {
+  color: #fffbeb !important;
+  font-weight: 800;
+  font-size: 1.5rem;
+}
+
+.site-nav .page-link {
+  color: #fef3c7 !important;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+.site-nav .page-link:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #ffffff !important;
+  text-decoration: none;
+}
+
+/* Banner Hero cálido con movimiento suave */
+@keyframes flotar {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes brillo {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.hero-banner {
+  background: linear-gradient(-45deg, #b45309, #ea580c, #d97706, #9a3412);
+  background-size: 300% 300%;
+  animation: brillo 8s ease infinite;
+  color: #ffffff;
+  padding: 2.5rem 2rem;
+  border-radius: 20px;
+  margin-bottom: 2rem;
+  box-shadow: 0 12px 28px rgba(180, 83, 9, 0.28);
+  text-align: center;
+}
+
+.hero-banner h1 {
+  font-size: 2.2rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+  animation: flotar 3s ease-in-out infinite;
+}
+
+.hero-banner p {
+  font-size: 1.1rem;
+  color: #fef3c7;
+  margin-bottom: 1.2rem;
+}
+
+.hero-badge {
+  display: inline-block;
+  background: #fffbeb;
+  color: #9a3412;
+  font-weight: 700;
+  padding: 8px 18px;
+  border-radius: 30px;
+  font-size: 0.9rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* Cuadrícula de imágenes destacadas */
+.galeria-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-bottom: 2.2rem;
+}
+
+.card-visual {
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 2px solid #fed7aa;
+  box-shadow: 0 6px 16px rgba(154, 52, 18, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-visual:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 14px 24px rgba(154, 52, 18, 0.18);
+}
+
+.card-visual img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  display: block;
+}
+
+.card-visual-body {
+  padding: 12px 14px;
+}
+
+.card-visual-body h3 {
+  margin: 0 0 4px 0;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #9a3412;
+}
+
+.card-visual-body p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #78350f;
+}
+
+/* Tarjetas cálidas para la lista de emprendimientos */
+.post-list > li {
+  background: #ffffff;
+  border-left: 6px solid #ea580c;
+  border-radius: 14px;
+  padding: 1.4rem 1.6rem;
+  margin-bottom: 1.2rem;
+  box-shadow: 0 5px 15px rgba(180, 83, 9, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.post-list > li:hover {
+  transform: translateX(6px);
+  box-shadow: 0 10px 22px rgba(180, 83, 9, 0.16);
+}
+
+.post-link {
+  color: #9a3412 !important;
+  font-weight: 700;
+  font-size: 1.3rem;
+}
+
+.post-meta {
+  display: inline-block;
+  background: #ffedd5;
+  color: #c2410c;
+  padding: 3px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+/* Pie de página cálido */
+.site-footer {
+  background: #431407;
+  color: #fed7aa;
+  border-top: 4px solid #ea580c;
+  margin-top: 3rem;
+}
+
+.footer-heading, .site-footer a {
+  color: #fffbeb !important;
+}
