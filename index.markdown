@@ -11,7 +11,7 @@ list_title: Emprendimientos Destacados
 </div>
 <div class="galeria-cards" id="emprendimientos">
   <div class="card-visual">
-    <img src="https://unsplash.com" alt="Café Orgánico del Altiplano">
+    <img src="{{ '/assets/cafe.jpg' | relative_url }}" alt="Café Orgánico del Altiplano">
     <div class="card-visual-body">
       <span class="tag-categoria">☕ Gastronomía</span>
       <h3>Café Orgánico del Altiplano</h3>
@@ -19,7 +19,7 @@ list_title: Emprendimientos Destacados
     </div>
   </div>
   <div class="card-visual">
-    <img src="https://unsplash.com" alt="TechFix Puno">
+    <img src="{{ '/assets/tech.jpg' | relative_url }}" alt="TechFix Puno">
     <div class="card-visual-body">
       <span class="tag-categoria">💻 Tecnología</span>
       <h3>TechFix Puno</h3>
@@ -27,7 +27,7 @@ list_title: Emprendimientos Destacados
     </div>
   </div>
   <div class="card-visual">
-    <img src="https://unsplash.com" alt="Dulce Altiplano">
+    <img src="{{ '/assets/dulce.jpg' | relative_url }}" alt="Dulce Altiplano">
     <div class="card-visual-body">
       <span class="tag-categoria">🧁 Repostería</span>
       <h3>Dulce Altiplano</h3>
