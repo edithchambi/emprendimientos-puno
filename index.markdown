@@ -9,7 +9,6 @@ list_title: Emprendimientos Destacados
   <p>¡Conectamos el talento, la gastronomía, el arte y la innovación estudiantil del Altiplano con toda la región!</p>
   <a href="#emprendimientos" class="btn-cta-vibrante">🚀 Explorar Emprendimientos</a>
 </div>
-
 <div class="galeria-cards" id="emprendimientos">
   <div class="card-visual">
     <img src="https://unsplash.com" alt="Café Orgánico del Altiplano">
@@ -30,7 +29,7 @@ list_title: Emprendimientos Destacados
   <div class="card-visual">
     <img src="https://unsplash.com" alt="Dulce Altiplano">
     <div class="card-visual-body">
-      <span class="tag-categoria">🍰 Repostería</span>
+      <span class="tag-categoria">🧁 Repostería</span>
       <h3>Dulce Altiplano</h3>
       <p>Tortas temáticas, postres caseros y bocaditos para eventos especiales.</p>
     </div>
