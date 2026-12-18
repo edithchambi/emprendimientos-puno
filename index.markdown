@@ -3,7 +3,6 @@ layout: home
 title: Inicio
 list_title: Emprendimientos Destacados
 ---
-</div>
 <div class="flyer-hero">
   <span class="cinta-promo">🔥 Vitrina Digital 2026 • Puno</span>
   <h1>IMPULSA PUNO</h1>
