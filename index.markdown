@@ -3,13 +3,6 @@ layout: home
 title: Inicio
 list_title: Emprendimientos Destacados
 ---
-
-c='https://placehold.co'" alt="Repostería Casera">
-    <div class="card-visual-body">
-      <h3>🍰 Dulce Altiplano</h3>
-      <p>Postres caseros y tortas personalizadas para cada ocasión.</p>
-    </div>
-  </div>
 </div>
 <div class="flyer-hero">
   <span class="cinta-promo">🔥 Vitrina Digital 2026 • Puno</span>
